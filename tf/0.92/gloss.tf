@@ -6,7 +6,7 @@
 @valueType=str
 @version=0.92
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-06T17:22:00+00:00Z
+@dateWritten=2026-10-19T12:46:46+00:00Z
 
 in
 chief part, beginning, origin
@@ -114389,13 +114389,10 @@ in
 family, race, nation, order, sort, kind
 them
 and
-large owl
-and
 owl
 and
-pelican
-and
-bee-eater
+to draw out, ETHPE to be taken out of the water, APH to draw out
+fish
 and
 large owl
 and
@@ -141426,19 +141423,15 @@ and
 field
 them
 and
-from
-rod, stripe, tribe
+to
+generation, family, race, tribe
 (relative)
-Zebulun
-Nakah
-and
-field
-her
-and
-Karthan
-and
-field
-her
+son
+Merari
+to
+Levite
+(relative)
+AF to tarry, to delay, SH to be slack, ESHTA to delay, to remain
 to be
 towns
 them
@@ -292603,19 +292596,22 @@ god
 be long, continue, last, saw, PA to repress, restrain, to saw, APH to make long
 breath, wind, spirit
 he
-because of
+not
+to say
 (relative)
-womb, tenderness, compassion
+merciful, tender, compassionate
+he
+THE LORD
 and
-rage
-with
-him
-and
-upon, because
-lawless, wicked, impious
-to rest, to stay quiet
-rage
-him
+to
+multitude, great part
+(relative)
+debt
+me
+he
+to leave, to leave behind, to dismiss, to remit
+to
+me
 not
 PE ptc only to trust, to put confidence in, ETHPE to trust, to rely upon
 upon, because
@@ -294123,17 +294119,19 @@ adultery
 (relative)
 debt
 with
-woman, wife
-man
+lady, mistress
+house
 not
-to increase, AF to make more, increase, add
-speech, diction, eloquence
+to stay, to sustain, ETHPE to support oneself, to lean on, to rely upon, PA to uphold, to support, ETHPA to lean on, to be supported
+joint, elbow
+you
 and
 not
-be long, continue, last, saw, PA to repress, restrain, to saw, APH to make long
+to mix, mingle, ETHPE to be mixed, PA to mingle, ETHPA to be mingled
 with
-her
-talk, discourse, tale
+him
+ass
+to grow old, to become antiquated
 lest, that not, why, is it not?
 to turn aside, to depart (from)
 after, following
@@ -294141,9 +294139,8 @@ her
 heart
 you
 and
-in
-blood, bloodshed
 guilty, condemned, conquered
+death
 to descend, PA to bring down, AF to cause to come down
 to
 Sheol, the pit, lower regions
@@ -302077,13 +302074,14 @@ laughter, sport, ridicule
 them
 boldness, intrepidity, audacity
 he
-and
-what
+gift, present, favour
+him
 (relative)
-to laugh, to be merry, to dance
-to shut, to stop. to block, ETHPE to be shut, repaired, PA to shut up closely, ETHPA to be stopped
-ear
-you
+lawless, wicked, impious
+to lift up, to rise up, ETHPE to stand erect, be erected, PA to make hair stand on end
+hair, fur, musical string
+(relative)
+hair
 and
 (relative)
 to shed, to pour out
@@ -302643,22 +302641,24 @@ as, almost, about
 leopard
 tear apart
 they, them
-to
-silver, money
+how
+however
+(relative)
+to hedge, to enclose, ETHPE to be stopped, blocked, PA to fence round, to repair, APH to fence round, repair
 you
-and
+vineyard, vine
+you
+in
+thorn, bramble
+thus, so, such
+even
 to
-gold
+mouth
 you
 to do, to make, to work
-you
-seal, signet right
+gate, door, entrance
 and
-to
-word, saying, thing, affair
-you
-to do, to make, to work
-weight, scale, balance
+bolt, bar, lock
 to
 silver, money
 you
@@ -304596,19 +304596,20 @@ chief
 congregation, synagogue
 to give ear, to give heed, to obey
 me
-not
-only ipf to give, to make to be, to put
-to
-other
-piece of flesh, wealth, riches
-you
-to
-to turn, to change, to move
+male offspring
 and
-to
-to seek
-from
-them
+woman, wife
+and
+brother
+and
+to love, to desire, PA to have mercy upon
+not
+to bear rule, to bear sway, AF to set in authority
+in
+you
+in
+life
+you
 while, until, unto
 you
 alive

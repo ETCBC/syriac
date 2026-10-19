@@ -5,9 +5,9 @@
 @valueType=str
 @version=0.92
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-06T17:22:04+00:00Z
+@dateWritten=2026-10-19T12:46:48+00:00Z
 
-1-407318	word
-407319-407349	book
-407350-408156	chapter
-408157-426297	verse
+1-407319	word
+407320-407350	book
+407351-408157	chapter
+408158-426298	verse

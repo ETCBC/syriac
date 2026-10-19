@@ -8,5 +8,5 @@
 @source=ETCBC Syriac Corpus
 @version=0.92
 @writtenBy=Text-Fabric
-@dateWritten=2026-10-06T17:22:10+00:00Z
+@dateWritten=2026-10-19T12:46:52+00:00Z
 
