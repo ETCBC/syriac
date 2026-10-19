@@ -8,7 +8,7 @@
 This is the Text-Fabric dataset of the ETCBC database of Syriac literature. It is the result of a collaboration of the [**ETCBC**](https://etcbc.nl) and the [**CACCHT**](https://github.com/CACCHT) project (Creating Annotated Corpora of Classical Hebrew Texts).
 
 ## Texts
-Version 0.91 of the dataset (based on the morphologically parsed file s12-out) is based on the following texts:
+Version 0.92 of the dataset (based on the morphologically parsed file s12-out) is based on the following texts:
 - Peshitta 
     - Genesis 
     - Exodus 
@@ -46,6 +46,7 @@ The texts are annotated with the following word level features:
 
 **g_cons**: the text of a word in ETCBC transcription  
 **g_cons_utf8**: the text of a word in estrangela script  
+**g_word**: the text of a word in ETCBC transcription, including the pointing marks `"`, `#` and `^` (based on s12-in from [ETCBC/ssi_morphology](https://github.com/ETCBC/ssi_morphology))  
 **lex**: lexeme in ETCBC transcription  
 **gloss**: English gloss  
 **sp**: part of speech  
