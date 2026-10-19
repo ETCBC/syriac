@@ -16,7 +16,7 @@ api = TF.load('''
 api.loadLog()
 api.makeAvailableIn(globals())
 
-F, L = api.F, api.L
+F, L, T = api.F, api.L, api.T
 
 
 def test_reconstruct_g_cons_from_morphemes():
@@ -26,3 +26,8 @@ def test_reconstruct_g_cons_from_morphemes():
 
 def test_g_word_without_pointing_equals_g_cons():
     assert all([re.sub('["#^]', '', F.g_word.v(w) or '') == (F.g_cons.v(w) or '') for w in F.otype.s('word')])
+
+
+def test_verse_references_are_unique():
+    verse_refs = [T.sectionFromNode(v) for v in F.otype.s('verse')]
+    assert len(verse_refs) == len(set(verse_refs))

@@ -39,6 +39,8 @@ Version 0.92 of the dataset (based on the morphologically parsed file s12-out) i
 - The Apocalypse of Daniel
 - The Apocalypse of Baruch
 
+In some passages the Syriac text has a verse order that differs from the common versification, so that a verse is split into two parts by other verses (Deuteronomy 14:16–17, Joshua 21:34, Sirach 5:6, 9:9, 27:14, 28:24–25 and 33:20). Such a verse is represented by a single verse node consisting of both parts, with a gap in between.
+
 ## Features
 All the text features are based on the ETCBC transcription. The dataset contains a representation of the consonantal text in Estrangela script as well.
 
