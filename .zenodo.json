@@ -1,0 +1,29 @@
+{
+  "title": "ETCBC/syriac: Text-Fabric dataset of the ETCBC Syriac Corpus",
+  "upload_type": "dataset",
+  "description": "The ETCBC database of Syriac literature in Text-Fabric format: Peshitta books, Syrohexapla Psalms and other Syriac texts, with word-level linguistic annotations. A collaboration of the ETCBC and the CACCHT project.",
+  "creators": [
+    {
+      "name": "Naaijer, Martijn",
+      "affiliation": "University of Zurich",
+      "orcid": "0009-0006-3325-0614"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Syriac",
+    "Peshitta",
+    "Syrohexapla",
+    "Text-Fabric",
+    "linguistic annotation",
+    "CACCHT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ETCBC/syriac",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
